@@ -7,7 +7,8 @@
 - **程式語言**：Python、C/C++、Java、C#、SQL
 - **嵌入式 / 硬體**：Arduino（GPIO、PWM、計時、SPI LCD）、微處理機、數位邏輯
 - **AI / 資料**：TensorFlow、MediaPipe、OpenCV、爬蟲與資料前處理
-- **網路 / 工具**：Socket（UDP / TCP）、Wireshark、Git / GitHub、LINE Messaging API
+- **後端 / 部署**：FastAPI、Docker、LINE Messaging API
+- **網路 / 工具**：Socket（UDP / TCP）、Wireshark、Git / GitHub
 
 ### 📂 專案
 
@@ -20,6 +21,6 @@
 
 ### 🏆 經歷
 
-- **畢業專題：多代理辯論假新聞查核系統**，獲 2025 全國 AI 專題創意競賽第三名。我負責 LLM 查核路徑（問題拆解、提示工程、RAG 檢索證據），準確率從 58.36% 提升至 83.95%，並負責 LINE Bot 串接
+- **畢業專題：多代理辯論假新聞查核系統**，獲 2025 全國 AI 專題創意競賽第三名。我負責 LLM 查核路徑（問題拆解、提示工程、RAG 檢索證據），準確率從 58.36% 提升至 83.95%，並以 FastAPI 建立後端服務、Docker 容器化部署，串接 LINE Bot
 - 國科會研究計畫兼任助理：車聯網任務卸載實驗環境建置（SUMO、Python）
 - 系羽球隊隊長：帶領球隊從 6 人成長到 38 人
