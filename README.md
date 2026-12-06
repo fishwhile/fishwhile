@@ -4,7 +4,7 @@
 
 ### 🛠️ 技能
 
-- **程式語言**：Python、C/C++、Java、C#、SQL
+- **程式語言**：Python、C/C++、Java、JavaScript、C#、SQL
 - **嵌入式 / 硬體**：Arduino（GPIO、PWM、計時、SPI LCD）、微處理機、數位邏輯
 - **AI / 資料**：TensorFlow、MediaPipe、OpenCV、爬蟲與資料前處理
 - **後端 / 部署**：FastAPI、Docker、LINE Messaging API
